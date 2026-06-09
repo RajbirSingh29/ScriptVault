@@ -1,12 +1,20 @@
 {
   "scripts": [
     {
+      "name": "CPKM PENDING MONTHS",
+      "file": "CPKM PENDING MONTHS.js"
+    },
+    {
       "name": "FILE DOWNLOADER",
       "file": "FILE DOWNLOADER.js"
     },
     {
       "name": "OPEN POPUPS V2",
       "file": "OPEN POPUPS V2.js"
+    },
+    {
+      "name": "STENCIL LOCATION UPDATE",
+      "file": "STENCIL LOCATION UPDATE.js"
     }
   ]
 }
