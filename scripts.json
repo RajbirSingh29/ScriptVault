@@ -5,6 +5,18 @@
       "file": "CPKM PENDING MONTHS.js"
     },
     {
+      "name": "DOWNLOAD (DATE WINDOW RULE)",
+      "file": "DOWNLOAD (DATE WINDOW RULE).js"
+    },
+    {
+      "name": "FILE DOWNLOADER (DOWNLOAD SECTION)",
+      "file": "FILE DOWNLOADER (DOWNLOAD SECTION).js"
+    },
+    {
+      "name": "FILE DOWNLOADER V2",
+      "file": "FILE DOWNLOADER V2.js"
+    },
+    {
       "name": "FILE DOWNLOADER",
       "file": "FILE DOWNLOADER.js"
     },
@@ -13,8 +25,20 @@
       "file": "OPEN POPUPS V2.js"
     },
     {
+      "name": "STENCIL EDIT (WRONG-RIGHT)",
+      "file": "STENCIL EDIT (WRONG-RIGHT).js"
+    },
+    {
+      "name": "STENCIL EDITOR - MASTER VERSION",
+      "file": "STENCIL EDITOR - MASTER VERSION.js"
+    },
+    {
       "name": "STENCIL LOCATION UPDATE",
       "file": "STENCIL LOCATION UPDATE.js"
+    },
+    {
+      "name": "USERS DATA FETCH",
+      "file": "USERS DATA FETCH.js"
     }
   ]
 }
