@@ -1,0 +1,12 @@
+{
+  "scripts": [
+    {
+      "name": "FILE DOWNLOADER",
+      "file": "FILE DOWNLOADER.js"
+    },
+    {
+      "name": "OPEN POPUPS V2",
+      "file": "OPEN POPUPS V2.js"
+    }
+  ]
+}
